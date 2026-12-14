@@ -3,6 +3,23 @@
 
 **Full Stack Web Application | PHP · Symfony · MySQL**
 
+## 🌐 Démonstration / Live Demo
+
+🇫🇷 Découvrez SDBM, une application web de gestion
+d'un catalogue de bières développée avec Symfony et MySQL.
+
+🇬🇧 Explore SDBM, a beer catalog management web
+application built with Symfony and MySQL.
+
+🚀 [Accéder à SDBM / Launch SDBM](https://sdbm-symfony.onrender.com/)
+
+> 🇫🇷 Le premier chargement peut prendre un peu de temps
+> si le serveur Render est en veille.
+>
+> 🇬🇧 The initial loading may take a little longer
+> if the Render server is idle.
+
+
 [🇫🇷 Français](#présentation-du-projet) | [🇬🇧 English](#project-overview)
 
 ## 🇫🇷 Présentation du projet
