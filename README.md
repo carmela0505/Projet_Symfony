@@ -76,6 +76,16 @@ and relational database management.
 | Deployment / Déploiement | Render |
 | Version Control | Git, GitHub |
 
+## Fonctionnalités / Key Features
+
+- Consultation du catalogue / Catalog browsing
+- Couleurs de bières / Beer colors
+- Fabricants / Manufacturers
+- Marques / Brands
+- Pays / Countries
+- Continents / Continents
+- Types de bières / Beer types
+
 ## 🏗️ Architecture
 
 ```mermaid
